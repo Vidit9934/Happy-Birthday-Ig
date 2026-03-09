@@ -1,0 +1,181 @@
+@import "tailwindcss";
+
+/* ===== Custom Theme ===== */
+@theme {
+  --color-princess-pink: #f9a8d4;
+  --color-princess-pink-dark: #ec4899;
+  --color-lavender: #c4b5fd;
+  --color-lavender-dark: #8b5cf6;
+  --color-soft-gold: #fbbf24;
+  --color-cream: #fefce8;
+  --color-rose: #fb7185;
+  --color-forest-green: #86efac;
+  --color-mystery-purple: #a78bfa;
+  --font-dancing: "Dancing Script", cursive;
+  --font-playfair: "Playfair Display", serif;
+  --font-vibes: "Great Vibes", cursive;
+}
+
+/* ===== Global Styles ===== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Playfair Display", serif;
+  overflow-x: hidden;
+  background: linear-gradient(135deg, #fce7f3, #ede9fe, #fef3c7);
+  min-height: 100vh;
+}
+
+/* ===== Storybook Heading Style ===== */
+.storybook-title {
+  font-family: "Great Vibes", cursive;
+  background: linear-gradient(135deg, #ec4899, #8b5cf6, #f59e0b);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.dancing-text {
+  font-family: "Dancing Script", cursive;
+}
+
+/* ===== Glow Button ===== */
+.glow-btn {
+  position: relative;
+  padding: 16px 40px;
+  border-radius: 9999px;
+  font-family: "Dancing Script", cursive;
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: white;
+  background: linear-gradient(135deg, #ec4899, #8b5cf6);
+  border: none;
+  cursor: pointer;
+  overflow: hidden;
+  transition: all 0.3s;
+  box-shadow: 0 0 20px rgba(236, 72, 153, 0.4), 0 0 40px rgba(139, 92, 246, 0.2);
+}
+
+.glow-btn:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 30px rgba(236, 72, 153, 0.6), 0 0 60px rgba(139, 92, 246, 0.4);
+}
+
+.glow-btn::after {
+  content: "";
+  position: absolute;
+  top: -50%;
+  left: -50%;
+  width: 200%;
+  height: 200%;
+  background: conic-gradient(from 0deg, transparent 0%, rgba(255,255,255,0.3) 10%, transparent 20%);
+  animation: spin 3s linear infinite;
+}
+
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}
+
+/* ===== Sparkle animation ===== */
+@keyframes float-up {
+  0% {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+  100% {
+    opacity: 0;
+    transform: translateY(-100vh) scale(0.5);
+  }
+}
+
+@keyframes twinkle {
+  0%, 100% { opacity: 0.3; transform: scale(0.8); }
+  50% { opacity: 1; transform: scale(1.2); }
+}
+
+@keyframes gentle-bounce {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-10px); }
+}
+
+@keyframes chest-shake {
+  0%, 100% { transform: rotate(0deg); }
+  25% { transform: rotate(-3deg); }
+  75% { transform: rotate(3deg); }
+}
+
+@keyframes golden-burst {
+  0% { opacity: 0; transform: scale(0.5); }
+  50% { opacity: 1; transform: scale(1.5); }
+  100% { opacity: 0; transform: scale(2); }
+}
+
+.animate-float-up {
+  animation: float-up linear forwards;
+}
+
+.animate-twinkle {
+  animation: twinkle 2s ease-in-out infinite;
+}
+
+.animate-gentle-bounce {
+  animation: gentle-bounce 2s ease-in-out infinite;
+}
+
+.animate-chest-shake {
+  animation: chest-shake 0.3s ease-in-out;
+}
+
+/* ===== Card Flip ===== */
+.card-flip {
+  perspective: 1000px;
+}
+
+.card-inner {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  transition: transform 0.6s;
+  transform-style: preserve-3d;
+}
+
+.card-inner.flipped {
+  transform: rotateY(180deg);
+}
+
+.card-front, .card-back {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  backface-visibility: hidden;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 2rem;
+}
+
+.card-front {
+  background: linear-gradient(135deg, #f9a8d4, #c4b5fd);
+}
+
+.card-back {
+  background: white;
+  transform: rotateY(180deg);
+}
+
+/* ===== Scrollbar ===== */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #fce7f3;
+}
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(#ec4899, #8b5cf6);
+  border-radius: 4px;
+}
