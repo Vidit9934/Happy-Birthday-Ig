@@ -81,20 +81,11 @@ export default function VideoPage() {
               <video
                 controls
                 autoPlay
-                className="w-full h-full object-cover"
+                className="w-[350px] h-[600px] mx-auto rounded-2xl object-contain bg-black"
                 poster=""
               >
-                {/* Replace this src with the actual birthday video URL */}
-                <source src="/birthday-video.mp4" type="video/mp4" />
-                <div className="absolute inset-0 flex items-center justify-center bg-gradient-to-br from-pink-200 to-purple-200">
-                  <div className="text-center">
-                    <p className="text-6xl mb-4">🎥</p>
-                    <p className="dancing-text text-xl text-purple-700">
-                      Place your birthday video as<br/>
-                      <code className="text-sm bg-white/50 px-2 py-1 rounded">public/birthday-video.mp4</code>
-                    </p>
-                  </div>
-                </div>
+                <source src="/video/birthday.mp4" type="video/mp4" />
+                Your browser does not support the video tag.
               </video>
             </div>
 
