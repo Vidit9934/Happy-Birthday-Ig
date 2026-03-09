@@ -75,18 +75,15 @@ export default function VideoPage() {
             transition={{ duration: 0.5 }}
           >
             <h2 className="storybook-title text-3xl sm:text-4xl mb-6">🎥 Birthday Wishes</h2>
-            
-            {/* Video placeholder - replace src with actual video */}
-            <div className="relative rounded-2xl overflow-hidden shadow-2xl border-4 border-pink-200 bg-black aspect-video mb-6">
-              <video
-                controls
-                autoPlay
-                className="w-[350px] h-[600px] mx-auto rounded-2xl object-contain bg-black"
-                poster=""
-              >
-                <source src="/video/birthday.mp4" type="video/mp4" />
-                Your browser does not support the video tag.
-              </video>
+            <div className="relative rounded-2xl overflow-hidden shadow-2xl border-4 border-pink-200 bg-black flex justify-center items-center mb-6" style={{height:'600px'}}>
+              <iframe
+                src="https://drive.google.com/file/d/1a689D6t_6ACwm9_sueZEWUHGoa8cqGiu/preview"
+                width="350"
+                height="600"
+                allow="autoplay"
+                className="rounded-2xl border-none"
+                title="Birthday Wishes Video"
+              ></iframe>
             </div>
 
             <p className="dancing-text text-lg text-purple-600 mb-6">
