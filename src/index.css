@@ -28,6 +28,7 @@ body {
   overflow-x: hidden;
   background: linear-gradient(135deg, #fce7f3, #ede9fe, #fef3c7);
   min-height: 100vh;
+  user-select: none;
 }
 
 /* ===== Storybook Heading Style ===== */

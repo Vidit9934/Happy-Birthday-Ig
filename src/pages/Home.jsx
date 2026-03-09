@@ -55,7 +55,7 @@ export default function Home() {
           className="mb-10"
         >
           <p className="dancing-text text-xl sm:text-2xl text-purple-700 mb-2">
-            <TypewriterText text="A magical adventure awaits you, Princess..." delay={1.8} />
+            <TypewriterText text="A magical adventure awaits you, Kashish..." delay={1.8} />
           </p>
           <p className="dancing-text text-lg text-pink-500 mt-4">
             <TypewriterText text="Explore the enchanted castle and unlock your royal treasures ✨" delay={3.5} />

@@ -225,7 +225,7 @@ export default function FinalGift() {
                 className="bg-white/60 backdrop-blur-sm rounded-3xl p-8 shadow-xl border-2 border-pink-200 mb-6"
               >
                 <p className="storybook-title text-3xl sm:text-4xl mb-4">
-                  Happy Birthday Princess ❤️
+                  Happy Birthday Kashish ❤️
                 </p>
                 <p className="dancing-text text-xl text-purple-600 leading-relaxed">
                   <TypewriterText

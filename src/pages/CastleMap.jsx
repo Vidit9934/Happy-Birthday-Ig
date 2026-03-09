@@ -25,7 +25,7 @@ export default function CastleMap() {
         className="text-center mb-8"
       >
         <h1 className="storybook-title text-4xl sm:text-6xl mb-2">🏰 The Enchanted Castle</h1>
-        <p className="dancing-text text-lg text-purple-600">Choose your next room, Princess...</p>
+        <p className="dancing-text text-lg text-purple-600">Choose your next room, Kashish...</p>
       </motion.div>
 
       {/* Castle Map Grid */}
